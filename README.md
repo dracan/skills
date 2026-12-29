@@ -36,6 +36,7 @@ Skills that make an agent work through things at my pace. No prerequisites.
 | `/dc:teach-me` | Teach me a topic one level of depth at a time, checking my understanding before going deeper. |
 | `/dc:draft-text` | Draft a reply, email, comment or post in one temporary file open in the side pane, and revise it there. Never sends it. |
 | `/dc:note-to-self` | Echo my note back as a pinned reminder in the chat, so it is easy to spot when I come back to a paused session. |
+| `/dc:update-all-dependencies` | Update a project's runtimes, frameworks and libraries to the latest stable versions, fix breaking changes, and adopt newly recommended patterns. |
 
 ```
 /plugin install dc@dracan-skills
