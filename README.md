@@ -27,7 +27,7 @@ with `claude` or `copilot`, e.g. `copilot plugin install dc@dracan-skills`.
 
 ## dc
 
-Skills that make an agent work through things at my pace. No prerequisites.
+General-purpose skills for working with an AI agent. No prerequisites.
 
 | Skill | What it does |
 | --- | --- |
