@@ -11,7 +11,7 @@ If I gave a project name or folders, use those, as a project can span several re
 
 ## Getting set up
 
-- Title this session "<project> session orchestrator".
+- Title this session "<project> (orchestrator)".
 - Find the project's sessions, including ones in its worktrees. Look well past the most recent ones, as forgotten sessions are the ones I most need to hear about.
 - List them for me, then ask me to nest them under this session in the sidebar if the app supports that, doing it yourself only if you have a tool for it. Nesting is how I tell you which sessions are yours, so once it's done, look again and go by that, including sessions nested further down or started by those sessions.
 - Tell me briefly what you can't do here, such as whether you'll be told when a session finishes. Then offer a full round-up.
