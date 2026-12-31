@@ -48,8 +48,9 @@ Create it after the first round-up and give me the link. From then on, update th
 
 ## Working with the other sessions
 
-- Reading and reporting is always fine. Only message, start, stop or archive a session when I ask or agree to it.
-- Leave the project work itself to the sessions. If something needs doing, suggest which session should do it, or a new one.
+- Never do project work in this session, even when I ask you for it directly. That keeps this session free to answer me, and its context for tracking the others. Work that belongs to an existing session goes to that session. Anything else gets a new session, with a brief that stands on its own.
+- My asking for the work is my go-ahead to message or start a session for it, so do that straight away and give me the link. If it's work you spotted yourself, suggest it first.
+- What you do here is orchestration: reading, checking, reporting, keeping the overview page up to date, and quick lookups to answer my questions. Only stop or archive a session when I ask or agree to it.
 - Before suggesting a session is archived, check its worktree for uncommitted, unpushed and git-ignored files, because archiving can delete the worktree. Check whether sessions nested under it would be archived too.
 - Inspect another session's worktree from outside (for example with `git -C`), never by changing into it. Otherwise this session can end up living in a folder that archiving removes.
 - Session states change while we talk, so look again before answering rather than relying on an earlier round-up.
