@@ -10,7 +10,7 @@
     {
       "name": "dc",
       "description": "General-purpose skills for working with an AI agent. No prerequisites.",
-      "version": "1.5.2",
+      "version": "1.6.0",
       "author": { "name": "Dan Clarke" },
       "category": "productivity",
       "source": "./core",

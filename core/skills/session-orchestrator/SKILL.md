@@ -30,6 +30,22 @@ Transcripts and session lists can be large, and this session needs to last. Read
 
 Link each session so I can jump to it, and say so when you couldn't confirm something.
 
+## Overview page
+
+Keep one page per project titled "<project> overview", so I can see where everything stands without asking. Make it a private artifact, or if this harness has no artifacts, a local page kept out of git. Never share it, as it can hold client or other private details.
+
+Show, in this order:
+
+- What needs me: decisions, approvals and replies.
+- Work in progress, with each session's purpose and next step.
+- What's waiting on others: who, for what, and since when.
+- What's ready to archive, and anything to save first.
+- Recently finished work, so it doesn't vanish once its session is archived.
+
+Link each session, and show when the page was last checked, as it's only as fresh as your last look. Make it quick to scan, and good on a phone as well as beside the chat.
+
+Create it after the first round-up and give me the link. From then on, update that same page whenever you learn something has changed, without asking, so the link never changes. If this project already has one, carry on with it. It's also your own record: if this conversation gets long or is replaced, reread it to pick up where things stood, then check it against the sessions.
+
 ## Working with the other sessions
 
 - Reading and reporting is always fine. Only message, start, stop or archive a session when I ask or agree to it.

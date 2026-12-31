@@ -37,7 +37,7 @@ General-purpose skills for working with an AI agent. No prerequisites.
 | `/dc:draft-text` | Draft a reply, email, comment or post in one temporary file open in the side pane, and revise it there. Never sends it. |
 | `/dc:note-to-self` | Echo my note back as a pinned reminder in the chat, so it is easy to spot when I come back to a paused session. |
 | `/dc:update-all-dependencies` | Update a project's runtimes, frameworks and libraries to the latest stable versions, fix breaking changes, and adopt newly recommended patterns. |
-| `/dc:session-orchestrator` | Turn the current session into a project's orchestrator: one place to ask what its other sessions have finished, what is outstanding, and what needs me. Needs an app that lets the agent see other sessions, such as the Claude desktop app. |
+| `/dc:session-orchestrator` | Turn the current session into a project's orchestrator: one place to ask what its other sessions have finished, what is outstanding, and what needs me. Keeps a private overview page up to date too. Needs an app that lets the agent see other sessions, such as the Claude desktop app. |
 
 ```
 /plugin install dc@dracan-skills
